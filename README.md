@@ -36,6 +36,20 @@ NPTEL Design & Analysis of Algorithms · Qubitech/WISER Quantum Computing (QC101
 
 ---
 
+### `// CONTACT`
+
+| | |
+|---|---|
+| **Email** | [charankondeti2007@gmail.com](mailto:charankondeti2007@gmail.com) |
+| **Location** | Eluru / Bhimavaram, Andhra Pradesh, India |
+| **GitHub** | [github.com/Charan-2007](https://github.com/Charan-2007) |
+| **Live Demo** | [show-star-625f0.web.app](https://show-star-625f0.web.app) *(Show / Star)* |
+| **LeetCode** | [leetcode.com/u/TxB1rQj2Yk](https://leetcode.com/u/TxB1rQj2Yk/) |
+| **CodeChef** | [codechef.com/users/k_cherry_2007](https://www.codechef.com/users/k_cherry_2007) |
+| **Codeforces** | [codeforces.com/profile/cherry2007](https://codeforces.com/profile/cherry2007) |
+
+---
+
 <p align="center">
   <a href="mailto:charankondeti2007@gmail.com">Email</a> ·
   <a href="https://github.com/Charan-2007">GitHub</a> ·
