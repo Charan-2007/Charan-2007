@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Specs and Metrics">
+  <!-- Left Panel: // SPECS -->
+  <rect x="0.75" y="0.75" width="588.5" height="208.5" rx="12" ry="12" fill="#0d111a" stroke="#1f2937" stroke-width="1.5" />
+  <circle cx="30" cy="36" r="3.5" fill="#8b5cf6" />
+  <text x="44" y="40.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#cbd5e1">// SPECS</text>
+  <line x1="26" y1="56" x2="564" y2="56" stroke="#1f2937" stroke-width="1" />
+
+  <text x="28" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748b">LANGUAGES</text>
+  <text x="148" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">Java, Python, TypeScript, SQL, Dart</text>
+
+  <text x="28" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748b">FRAMEWORKS</text>
+  <text x="148" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">React, Node.js, Three.js, Flutter, Express</text>
+
+  <text x="28" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748b">CREATIVE</text>
+  <text x="148" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">After Effects, Premiere Pro, Figma</text>
+
+  <text x="28" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748b">OS / ENV</text>
+  <text x="148" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">Windows 11 + CachyOS (Hyprland)</text>
+
+  <!-- Right Panel: // METRICS & HIGHLIGHTS -->
+  <rect x="610.75" y="0.75" width="588.5" height="208.5" rx="12" ry="12" fill="#0d111a" stroke="#1f2937" stroke-width="1.5" />
+  <circle cx="640" cy="36" r="3.5" fill="#38bdf8" />
+  <text x="654" y="40.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#cbd5e1">// METRICS &amp; HIGHLIGHTS</text>
+  <line x1="636" y1="56" x2="1174" y2="56" stroke="#1f2937" stroke-width="1" />
+
+  <text x="638" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f8fafc">422+ CP problems solved</text>
+  <text x="638" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">MentorPick · CodeChef · LeetCode · Codeforces</text>
+
+  <text x="638" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">CGPA 8.27 · B.Tech CSE (2024–2028) @ VITB</text>
+  <text x="638" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">NPTEL DAA · Qubitech/WISER QC101 · 7× Infosys Springboard AI/NLP</text>
+</svg>
